@@ -4,7 +4,7 @@ Welcome to the Dex-Invention-Kenya-DexKE- wiki!
 
 
 ## Description: 
-The Dex Invention Kenya (DexKEe) project is a project to create a decentralized invention application that citizens will be able to self-register their inventions and patent them using Blockchain and Smart Contracts (tokenization). The DexKE will also have a web and mobile application that will allow users to register their inventions, track the status of their patents, and connect with other inventors.
+The Dex Invention Kenya (DexKE) project is a project to create a decentralized invention application that citizens will be able to self-register their inventions and patent them using Blockchain and Smart Contracts (tokenization). The DexKE will also have a web and mobile application that will allow users to register their inventions, track the status of their patents, and connect with other inventors.
 Problem: Many inventions in Kenya are never patented or copyrighted, which leaves them vulnerable to being stolen. The DexKE will help to protect these inventions by providing a simple and affordable way for inventors to register their work using blockchain technology and Smart Contracts. Additionally, the DexKE's web and mobile applications will make it easier for inventors to connect with each other and share ideas.
 
 ## Scope
